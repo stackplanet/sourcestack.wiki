@@ -1,0 +1,9 @@
+Ideas for forks include:
+
+* Other client frameworks: React, Vue, Svelte...
+* Other CSS frameworks/approaches: Bootstrap, MaterialCSS, no framework...
+* Server side rendering
+* GraphQL instead of REST
+* Javascript instead of Typescript
+* Other clouds: GCP, Azure...
+* Relational databases (I'm working on an Aurora Serverless fork)
