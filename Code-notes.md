@@ -1,8 +1,11 @@
-# Organisation
+# Code organisation
 
-- `ui`: the client-side user interface
-- `api`: the REST api
-- `infra`: the cloud infrastructure (Lambda, DynamoDB etc)
+Code is organised in the following top-level folders:
+
+- `ui`: client-side user interface
+- `api`: REST api
+- `infra`: cloud infrastructure (Lambda, DynamoDB etc)
+- `scripts`: scripts run via `npm run ...`
 
 # Generic vs app-specific code
 
