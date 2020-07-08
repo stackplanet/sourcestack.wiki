@@ -1,5 +1,3 @@
-# sourcestack vs AWS Amplify
-
 I've used AWS Amplify to create a number of applications and it's a great tool. 
 
 However there are a few things about Amplify that don't fit with my personal preferences and technical requirements. At the time of writing, this includes the following:
