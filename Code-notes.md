@@ -51,6 +51,5 @@ Of course, you can still modify generic code if it doesn't suit your needs.
         else {
             res.send('Hello anonymous');
         }
-        
     });
 ```
