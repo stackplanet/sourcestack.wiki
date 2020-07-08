@@ -16,7 +16,7 @@ Generic code can be found in:
 * `ui/src/generic` - login pages, sign up pages, forgot password pages etc.
 * `scripts` - the scripts documented above, e.g. build, deploy etc.
 * `api/src/generic` - authentication handler, backend configuration etc.
-* `infra/src/generic` - the base stack defined in CDK. Note that the app-specific DynamoDB tables are defined in infra/src/stack.ts and this would be changed on a per-app basis.
+* `infra/src/generic` - the base stack defined in CDK. 
 
 Of course, you can still modify generic code if it doesn't suit your needs.
 
