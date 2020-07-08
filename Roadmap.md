@@ -1,5 +1,6 @@
 - sensible stack traces/source maps for lambda?
 - Fix email domain: currently appears in inbox as "noreply@sourcestack-demo.com via amazonses.com"
+- Fully local mode using DynamoDB local and stubbed Cognito
 - Document end-to-end testing process
 - Full cross browser testing (IE?)
 - Move to HTTP API, see https://github.com/aws/aws-cdk/issues/5362
