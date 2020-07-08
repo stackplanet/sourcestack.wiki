@@ -1,2 +1,2 @@
-- Fix error `caniuse-lite is outdated. Please run the following command: `npm update``
+- Fix error `caniuse-lite is outdated. Please run the following command: npm update`
   - Fixed by running `npx browserslist@latest --update-db`
