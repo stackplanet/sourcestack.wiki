@@ -6,4 +6,4 @@ sourcestack is designed to be [forked](https://docs.github.com/en/github/getting
 * GraphQL instead of REST
 * Javascript instead of Typescript
 * Other clouds: GCP, Azure...
-* Relational databases (I'm working on an Aurora Serverless fork)
+* Relational databases (an Aurora Serverless fork is under development)
