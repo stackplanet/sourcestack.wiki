@@ -4,7 +4,7 @@ Frameworks like [AWS Amplify](https://aws.amazon.com/amplify) aim to simplify de
 
 sourcestack takes a **low abstraction** approach, surfacing all infrastructure as source code within the template instead of pushing it down into libraries and code generation tools. This gives the developer total control and encourages a deeper understanding of the technology stack. 
 
-Infrastructure includes:
+Infrastructure captured as source code includes:
 
 * Cloud resources
 * Security code and login UI
