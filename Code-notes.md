@@ -1,6 +1,6 @@
 # Architecture
 
-[[/architecture.png]]
+[[https://raw.githubusercontent.com/stackplanet/sourcestack/master/architecture.png]]
 
 # Code organisation
 
