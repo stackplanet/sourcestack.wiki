@@ -8,6 +8,7 @@
   - Not GA in CDK yet, see https://github.com/aws/aws-cdk/issues/5301
 - Aurora Serverless fork
 - React fork
+- Windows support
 - Include email address as field in JWT to avoid extra Cognito API calls
 - why do tsc compile errors not break the build?
 - Add example social logins
