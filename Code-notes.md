@@ -1,6 +1,6 @@
 # Architecture
 
-[[architecture.png]]
+[[/architecture.png]]
 
 # Code organisation
 
