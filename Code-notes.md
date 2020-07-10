@@ -1,3 +1,7 @@
+# Architecture
+
+![Architecture Diagram](architecture.png?raw=true)
+
 # Code organisation
 
 Code is organised in the following top-level folders:
