@@ -1,4 +1,5 @@
 - Sensible stack traces/source maps for lambda
+- Test on Linux
 - Fully local mode using DynamoDB local and stubbed Cognito
 - Full cross browser testing (IE support?)
 - Fix email domain: currently appears in inbox as "noreply@sourcestack-demo.com via amazonses.com"
