@@ -3,6 +3,7 @@
 - Full cross browser testing (IE support?)
 - Fix email domain: currently appears in inbox as "noreply@sourcestack-demo.com via amazonses.com"
 - Document end-to-end testing process
+- why do tsc compile errors not break the build?
 - Move to HTTP API, see https://github.com/aws/aws-cdk/issues/5362
   - https://aws.amazon.com/blogs/compute/building-better-apis-http-apis-now-generally-available/
   - Not GA in CDK yet, see https://github.com/aws/aws-cdk/issues/5301
@@ -10,7 +11,6 @@
 - React fork
 - Windows support
 - Include email address as field in JWT to avoid extra Cognito API calls
-- why do tsc compile errors not break the build?
 - Add example social logins
 - Favicon for demo app
 - CDK definitions for pipelines
