@@ -1,6 +1,6 @@
 # Architecture
 
-![Architecture Diagram](architecture.png?raw=true)
+![Architecture Diagram](/architecture.png?raw=true)
 
 # Code organisation
 
