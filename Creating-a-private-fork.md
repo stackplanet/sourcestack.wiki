@@ -6,7 +6,7 @@ Create a new private project <private-repo> on GitHub then run the following:
 git clone --bare https://github.com/stackplanet/sourcestack
 cd sourcestack.git
 git push --mirror https://github.com/yourname/private-repo.git
-git ..
+cd ..
 rm -rf sourcestack.git
 ```
 
